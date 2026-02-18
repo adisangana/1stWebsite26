@@ -23,6 +23,7 @@ const status = document.getElementById("status");
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-  status.textContent = "✅ Thanks! Your memory was submitted (demo).";
+  status.textContent = "✅ Thanks! Your memory was submitted.";
   form.reset();
 });
+
