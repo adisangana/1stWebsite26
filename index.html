@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denver Nuggets(The Best)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>Denver Nuggets</h1>
+      <nav aria-label="Site navigation">
+        <a href="#about">About</a>
+        <a href="#players">Players</a>
+        <a href="#contact">Fan Form</a>
+        <a href="https://www.nba.com/nuggets" target="_blank" rel="noopener noreferrer">Official Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="panels">
+    <section id="about">
+      <h2>About the Team</h2>
+      <p>
+        The Denver Nuggets are the best team in the NBA. They are led by the greatest basketball player of our generation Nikola "The Goat" Jokic. The team is filled with dawgs up and down the roster. Nikola Jokic has won multiple mvps and the this iteration of the team has even won a championship.
+      </p>
+      <p>
+        Nikola Jokic is the best center and genuinely should be in the goat conversations. Jamal Murray is an absolute beast and is one of the best playoff performers of all time. Aaron gordon is Mr. Nugget and a dawg that does everything on the court. There are many other beasts such as Christian Braun, Peyton Watson, rip MPJ, and more!
+      </p>
+      <p>
+        If you want to watch the nuggets get ready to witness peak. The way Jokic controls the floor the way Murray dances around defenders it is a 5 course meal!
+      </p>
+
+      <figure>
+        <img
+          src="https://cdn.allcitynetwork.com/wp-content/uploads/sites/6/2023/11/21124634/USATSI_18027874_168383315_lowres-e1652106444994-scaled.jpg"
+          alt="Jokic"
+          width="240"
+          loading="lazy"
+        />
+        <figcaption>The Greatest</figcaption>
+      </figure>
+
+      <button id="toggleFacts" type="button" aria-expanded="false" aria-controls="facts">
+        Show quick facts
+      </button>
+
+      <div id="facts" hidden>
+        <h3>Quick facts</h3>
+        <ul>
+          <li>The only team that the nuggets have swept are Lebrons Lakers.</li>
+          <li>The home arena is located 5,280 feet above sea level and known for the altitude.</li>
+          <li>Nikola Jokic was the 41st pick and was drafted during a Taco Bell commercial.</li>
+        </ul>
+        <p>
+          Learn more: <a href="https://www.denverstiffs.com/" target="_blank" rel="noopener noreferrer">Mile High Sports Nuggets Page</a>
+          and <a href="https://www.basketball-reference.com/teams/DEN/" target="_blank" rel="noopener noreferrer">Basketball-Reference</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="players">
+      <h2>Notable Players</h2>
+      <p>
+        Here are a few notable nuggets players in the recent era that have led the team to a championship.
+      </p>
+
+      <ol>
+        <li>Nikola Jokić</li>
+        <li>Jamal Murray</li>
+        <li>Aaron Gordon</li>
+      </ol>
+
+      <h3>Mini table</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Style</td>
+            <td>Ball movement / playmaking</td>
+          </tr>
+          <tr>
+            <td>Strength</td>
+            <td>Half-court execution</td>
+          </tr>
+          <tr>
+            <td>Home crowd</td>
+            <td>High altitude energy</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        More Nuggets coverage:
+        <a href="https://www.espn.com/nba/team/_/name/den/denver-nuggets" target="_blank" rel="noopener noreferrer">ESPN team page</a>
+        and
+        <a href="https://www.nba.com/stats/team/1610612743" target="_blank" rel="noopener noreferrer">NBA team stats</a>.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Fan Form</h2>
+      <p>Submit your favorite Nuggets memory!</p>
+
+      <form id="fanForm">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="memory">Favorite memory</label>
+        <textarea id="memory" name="memory" rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+        <p id="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Denver Nuggets Fan Page</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
